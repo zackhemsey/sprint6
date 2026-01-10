@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 	"time"
-	"github.com/Yandex-Practicum/go1fl-sprint6-final/service"
+	"github.com/Yandex-Practicum/go1fl-sprint6-final/internal/service"
 )
 
 func HomeHandler(w http.ResponseWriter, r *http.Request) {
